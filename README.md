@@ -60,6 +60,3 @@ Terdapat dua interaksi utama pada aplikasi MoodQuote:
 
 - **Tombol Inspirasi Baru:** Menggunakan `Math.random()` untuk memilih dan menampilkan kutipan motivasi secara acak dari array.
 - **Tombol Reset:** Mengembalikan teks kutipan ke tampilan awal.
-## 🖼️ Tampilan Aplikasi
-
-![Hasil Aplikasi MoodQuote](Screenshot/Hasil%20Dari%20MoodQuote.png)
